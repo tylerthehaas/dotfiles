@@ -96,7 +96,7 @@ if _has bat; then
   export MANROFFOPT="-c"
 fi
 
-# PAI System paths
+# System paths
 export PROJECTS_DIR="$HOME/Projects"
 export CONSULTING_DIR="$HOME/Consulting"
 export DOTFILES_DIR="$HOME/dotfiles"
@@ -303,7 +303,6 @@ alias gbd="git-branch-delete interactive"
 
 # Claude AI
 # alias claude="/opt/homebrew/bin/claude"
-alias cc="cd $HOME/PAI && claude"
 
 # Zoxide aliases (cdi, zz) defined in deferred init block above
 # Set ZOXIDE_REPLACE_CD=1 in .zshenv to also replace cd with z
@@ -494,9 +493,6 @@ bindkey '^n' history-search-forward
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
 fpath=(/Users/tylerhaas/.docker/completions $fpath)
 # End of Docker CLI completions
-
-# PAI alias
-# alias pai='bun /Users/tylerhaas/.claude/PAI/Tools/pai.ts'
 
 # Pi
 export PATH="/Users/tylerhaas/.local/share/mise/installs/node/24.5.0/bin:$PATH"
